@@ -82,8 +82,7 @@ The end-to-end tests run the real handlers against the SDK's fake Gladys.
   [LM1LC3N7/gladys-cambridge-audio](https://github.com/LM1LC3N7/gladys-cambridge-audio)
   (same author, Apache-2.0).
 
-NAD is a trademark of its owner, used here only to name the compatible
-products.
+NAD and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by NAD.
 
 ## Releasing
 

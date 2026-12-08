@@ -46,6 +46,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): no logo: the brand/press page https://nadelectronics.com/pages/brand and the terms of use return 403 (unreadable, so no logo by caution); owner not stated (footer: NAD, a member of the Lenbrook Group), so 'their respective owner'.
 - Forum: no dedicated topic, no post from this module's work; one recap per
   wave in /t/10385, posted by the main session.
 - Reuse: gladhorn/nad_receiver 0.4.0 (MIT, formerly joopert/nad_receiver,

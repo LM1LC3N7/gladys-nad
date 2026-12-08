@@ -114,3 +114,5 @@ has none. It keeps in `/data/nad.json` the list of the known devices
 - Home Assistant uses port 53 by default for this protocol, `nad_receiver`
   port 23: if your device does not answer on 23, try `:53`.
 - Never tested with a real device: the real answers may differ.
+
+NAD and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by NAD.

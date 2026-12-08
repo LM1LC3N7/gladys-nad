@@ -124,3 +124,5 @@ n'en a pas. Elle garde dans `/data/nad.json` la liste des appareils connus
   `nad_receiver` le port 23 : si votre appareil ne répond pas sur le 23,
   essayez `:53`.
 - Jamais testé avec un vrai appareil : les vraies réponses peuvent différer.
+
+NAD et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec NAD ni approuvée par NAD.
